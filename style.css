@@ -1,0 +1,111 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+ 
+}
+body{
+    background: linear-gradient(to bottom  , skyblue ,pink);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+#quiz{
+    background: rgba(9000, 00, 200, 0.2);
+    backdrop-filter: blur(10);
+    width: 85vw;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 10%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+#quiz h1{
+    font-size: 9vw;
+    font-family: "Roboto", sans-serif;
+   font-optical-sizing: auto;
+   border-bottom: 5px solid black;
+   padding: 10px 2px;
+}
+
+#questions{
+    padding: 20px;
+}
+#options{
+    display: inline-block;
+    font-weight: bold(15);
+    display: flex;
+    padding: 0px 0px 15px 0px;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+#options button{
+   border: 2px solid black; 
+   padding: 5px 10px;
+   border-radius: 30px;
+   font-size: 4vw;
+}
+#questions h2{
+    font-size: 7vw;
+    padding: 0px 2px 20px 2px;
+}
+.timing{
+    font-weight: bold;
+    font-size: 5vw;
+}
+.btn{
+    color: black;
+    background: white;
+    padding: 10px 40px;
+    border: 2px solid black;
+    border-radius: 30px;
+    font-size: 3vw;
+}
+.btn:hover{
+    background: black;
+    color: white;
+}
+#btns{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+#options button:hover{
+    background: black;
+    color: white;
+    font-size: 4.5vw;
+    padding: 10px 10px;
+}
+
+.option{
+     border: 2px solid black;
+     padding: 5px 10px;
+     border-radius: 30px;
+     font-size: 4vw;
+}
+.option:hover{
+    background: black;
+    color: white;
+    font-size: 4.5vw;
+    padding: 10px 10px;
+}
+#result{
+    font-size: 3vh;
+    margin: 20px ;
+}
+#alert{
+    color: red;
+    font-size: 5vh;
+    padding: 10px 5px;
+}
